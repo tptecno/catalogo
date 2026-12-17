@@ -3,7 +3,7 @@ ACER,,
 "Processor: Intel® Core™ Ultra 9 processor 288V (Up to 48 NPU TOPS - Up to 67 GPU TOPS), Memory: 32GB LPDDR5X Onboard , Storage: 1TB PCIe Gen 4 Solid State Drive, Video Card: Intel® ARC™ 140V Graphics, Display:14"" Multi-Touch Display with IPS (In-Plane Switching) Technology, WUXGA 1920 x 1200, 100% sRGB, High Brightness (400nits) Acer ComfyView™ LED-backlit TFT LCD (16:10 Aspect Ratio), Wi-Fi 6E with 2.4GHz, 5GHz and 5GHz Bands and Bluetooth® 5.3",,
 "Windows 11 Home x 64 bits, preinstalado.
  Peso 1,50Kg. - FHD IR Webcam (1920 x 1080) with Blue Glass supporting 1080p video",,
-"ACER ASPIRE GO 15 (AG15-21PT-R0E2) 15.6"" FHD TOUCHSCREEN STEAM BLUE [PAD NUMÉRICO]",USD 920,STK
+"ACER ASPIRE GO 15 (AG15-21PT-R0E2) 15.6"" FHD TOUCHSCREEN STEAM BLUE [PAD NUMÉRICO] + FUNDA DE REGALO",USD 970,STK
 "Processor: AMD Ryzen 5 40, 4 cores / 8 threads, 2.8 GHz base frequency, up to 4.3 GHz, Memory: 16GB LPDDR5X RAM
  Storage: 1TB PCIe Gen 3 NVMe SSD, Video Card: Integrated AMD Radeon 610M Graphics, Display: 15.6"" Full HD IPS (1920 x 1080), Touchscreen, 60Hz, 300 nits, Acer ComfyView, Wireless: Wi-Fi 6 (802.11ax), Bluetooth 5.2 or above",,
 "Windows 11 Home 64-bit, preinstalado.
@@ -150,7 +150,7 @@ DELL,,
 "Processor: 1.3 gigahertz 13th Intel Generation Core i7 1355U up 3.4 gigahertz (10-core), Memory: 16GB DDR4 2666MHz RAM, Storage: 512GB M.2 PCIe NVMe Solid State Drive , Video Card: Intel UHD Graphics Integrated, Display: 15.6"" Full HD (1920 x 1080) Touch Screen Refresh Rate: 60Hz Anti-glare, Brightness: 220 nits",,
 "Windows 11 Home in S Mode x 64 bits, preinstalado
  Peso 1.86Kg, Integrated Widescreen HD (720p) Webcam",,
-"DELL 16S (LDS16265-A908BLU) 16"" FHD+ TOUCHSCREEN CELESTIAL BLUE",USD 1.650,STK
+"DELL 16S (LDS16265-A908BLU) 16"" FHD+ TOUCHSCREEN CELESTIAL BLUE",USD 1.600,STK
 "Processor: AMD Ryzen AI 7 445, 6 cores / 12 threads, up to 4.6 GHz, Memory: 32GB LPDDR5X RAM, Storage: 512GB M.2 2230 PCIe Gen 4 NVMe SSD, Video Card: Integrated AMD Radeon Graphics, Display: 16"" FHD+ (1920 x 1200), Touchscreen, 400 nits, ComfortView, Wireless: Wi-Fi 7, Bluetooth",,
 "Windows 11 Home 64-bit, preinstalado.
  Peso 1,81 Kg. - Cámara FHD + micrófonos duales",,
@@ -454,7 +454,7 @@ MSI NVIDIA RTX SPARK,,
 "Windows 11 Pro 64-bit, preinstalado.
  Peso 1,90 Kg. - Cámara FHD IR + micrófonos array",,
 SAMSUNG,,
-"SAMSUNG GALAXY BOOK 5 PRO (NP940XHA-KG1US) 14"" 3K AMOLED TOUCHSCREEN LAPTOP GRAY",USD 1.550,STK
+"SAMSUNG GALAXY BOOK 5 PRO (NP940XHA-KG1US) 14"" 3K AMOLED TOUCHSCREEN LAPTOP GRAY",USD 1.550,CONS
 "Processor: 3.6 gigahertz Intel Core Ultra 7 256V, Memory: 16GB LPDDR5X 7467 Mhz RAM, Storage: 512GB PCIe® NVMe™ M.2 Solid State Drive, Video Card: Integrated Intel Arc, Display: 14"" 2880 x 1800 AMOLED Touchscreen Refresh Rate 120Hz, AX Wi-Fi 6E Bluetooth",,
 "Microsoft® Windows 11 Home (64-bit) , preinstalado
  Peso 1.23Kg, Integrated 720p Webcam",,
@@ -463,10 +463,6 @@ SAMSUNG,,
  Snapdragon Qualcomm Adreno Integrated, Display: 15.6"" Full HD (1920 x 1080) IPS Copilot+ PC Refresh Rate: 60Hz, Anti-glare, Brightness: 300 nits Wi-Fi 7, Bluetooth",,
 "Microsoft® Windows 11 Home (64-bit) , preinstalado
  Peso 1.50Kg, Integrated 720p Webcam",,
-"SAMSUNG GALAXY BOOK 5 360 Copilot+ PC (NP750QHA-KA1US) 15.6"" FHD OLED AMOLED TOUCHSCREEN LAPTOP GRAY [Pad Numérico]",USD 1.750,CONS
-"Processor: 2.2 gigahertz Intel Core Ultra 7 Series 2 256V (8-core), Memory: 16GB LPDDR5X RAM, Storage: 512GB PCIe® NVMe™ M.2 Solid State Drive, Video Card: Intel Arc Integrated, display: 15.6"" Full HD (1920 x 1080) Oled amoled Touchscreen 60Hz, Wi-Fi, Bluetooth",,
-"Microsoft® Windows 11 Home (64-bit) , preinstalado
- Peso 1.23Kg, Integrated 720p Webcam",,
 "SAMSUNG GALAXY BOOK6 PRO (NP940XJG-KG2US) 14"" 3K AMOLED TOUCHSCREEN LAPTOP GRAY",USD 1.850,CONS
 "Processor: Processor: Intel® Core™ Ultra 7 356H (18M Cache, up to 4.70 GHz), Intel® NPU, Memory: 16GB LPDDR5X, Storage: 512GB NVMe SSD, Display: 14"" WQXGA+ (2880 x 1800) Touchscreen Dynamic AMOLED 2X, Anti-Reflective, Wi-Fi 7, 802.11 a/b/g/n/ac/ax/be, Bluetooth v5.4, FingerPrint Reader",,
 Video Card: Intel® Graphics,,
